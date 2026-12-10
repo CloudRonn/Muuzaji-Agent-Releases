@@ -11,6 +11,8 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     steps:
+      - name: Check out release repository
+        uses: actions/checkout@v4
       - name: Read release manifest
         id: meta
         shell: pwsh
